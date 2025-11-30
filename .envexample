@@ -1,0 +1,23 @@
+# Example environment file for local development
+# Copy this to `.env` and fill values before running the app.
+
+# Django settings module
+DJANGO_SETTINGS_MODULE=backend.settings
+
+# Debug flag (set to False in production)
+DEBUG=True
+
+# Secret key used by Django (replace with a secure value in production)
+SECRET_KEY=replace-me-with-a-secure-key
+
+# OpenAI API key for chat integration
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Database: example uses sqlite by default. For Postgres, use a full URL.
+# Examples:
+# SQLITE: sqlite:///db.sqlite3
+# POSTGRES: postgres://user:password@host:port/dbname
+DATABASE_URL=sqlite:///db.sqlite3
+
+# Comma-separated allowed hosts (for production set appropriate hosts)
+ALLOWED_HOSTS=127.0.0.1,localhost

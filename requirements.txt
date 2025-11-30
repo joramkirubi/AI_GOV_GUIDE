@@ -1,0 +1,9 @@
+Django==5.2.8
+djangorestframework
+python-dotenv
+openai
+django-cors-headers
+
+# Optional / common extras you may want later:
+# gunicorn
+# psycopg2-binary

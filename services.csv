@@ -1,0 +1,49 @@
+name,category,description,steps,documents,fees,processing_time,eligibility
+Apply for Passport,Immigration,Obtain a national passport,"1. Fill online form;2. Pay fee;3. Book appointment;4. Submit documents","ID, Birth Certificate",4500 KES,10 days,Citizens above 18
+Renew Driver's License,Transport,Renew expired driver’s license,"1. Log in to NTSA TIMS;2. Apply for renewal;3. Collect license","ID, Old License",2000 KES,5 days,Valid drivers only
+Register for NHIF,Health,Register for national health insurance,"1. Visit NHIF portal;2. Fill registration form;3. Submit ID and KRA PIN","ID, KRA PIN",500 KES,2 days,All citizens
+Apply for KRA PIN,Taxes,Get Kenya Revenue Authority PIN,"1. Visit KRA iTax;2. Fill personal details;3. Submit ID","ID",0 KES,1 day,All citizens
+Apply for Business Permit,Business,Obtain operating license for business,"1. Fill application;2. Submit requirements;3. Pay fee","Business Registration Certificate",Varies,3 days,Business owners
+Register Birth Certificate,Immigration,Register a newborn's birth,"1. Fill registration form;2. Submit to local registry","Parents' ID, Child's details",0 KES,5 days,Parents or guardians
+Apply for Marriage Certificate,Immigration,Obtain a legal marriage certificate,"1. Fill form;2. Submit at registry","IDs of both partners",2000 KES,7 days,Couples legally married
+Apply for Driving Test,Transport,Book a driving test,"1. Fill application;2. Pay fee;3. Schedule test","ID, KRA PIN",1000 KES,2 days,Learner drivers
+Vehicle Registration,Transport,Register a new vehicle,"1. Fill application;2. Submit documents;3. Pay fee","Logbook, ID, KRA PIN",Varies,5 days,Vehicle owners
+Renew Vehicle Logbook,Transport,Renew vehicle registration,"1. Submit application;2. Pay fee;3. Collect updated logbook","Old Logbook, ID",Varies,3 days,Vehicle owners
+Apply for National ID,Immigration,Obtain Kenyan national ID,"1. Fill form;2. Submit documents;3. Biometric capture","Birth Certificate, Passport photo",0 KES,7 days,Citizens above 18
+Apply for Visa,Immigration,Obtain a visa to enter Kenya,"1. Fill online application;2. Submit documents;3. Pay fee","Passport, Photo",5000 KES,5 days,Foreign nationals
+File Income Tax Return,Taxes,Submit annual tax return,"1. Log in to KRA iTax;2. Fill return;3. Submit online","KRA PIN",0 KES,1 day,Taxpayers
+Register Company,Business,Register a new business entity,"1. Choose business name;2. Fill registration form;3. Submit and pay","ID, Business details",1500 KES,3 days,Business owners
+Apply for HELB Loan,Education,Request higher education loan,"1. Log in to HELB portal;2. Fill application;3. Submit supporting documents","ID, Admission letter, KRA PIN",0 KES,5 days,Eligible students
+Register for Social Security,Social Services,Enroll in national pension scheme,"1. Fill registration form;2. Submit documents","ID, KRA PIN",0 KES,3 days,Working citizens
+Apply for National Health Card,Health,Access public health services,"1. Fill application;2. Submit documents","ID, NHIF membership",0 KES,2 days,All citizens
+Apply for Police Clearance,Security,Obtain certificate of good conduct,"1. Fill application;2. Submit documents;3. Pay fee","ID, Passport",1050 KES,5 days,All citizens
+Apply for Firearm License,Security,Get legal license to own firearm,"1. Fill form;2. Submit documents;3. Pay fee","ID, Certificate of competency",5000 KES,7 days,Eligible citizens
+Renew Passport,Immigration,Renew existing passport,"1. Fill renewal form;2. Pay fee;3. Submit old passport","Old Passport, ID",4500 KES,10 days,Citizens above 18
+Apply for Building Permit,Urban Planning,Obtain construction permit,"1. Submit building plans;2. Pay fee;3. Approval process","Architectural plans, ID",Varies,14 days,Property owners
+Pay Traffic Fine,Transport,Settle traffic violations,"1. Log in to eCitizen;2. Pay fine","ID, Violation notice",Varies,1 day,Traffic offenders
+Apply for Land Title,Land Services,Obtain official land title,"1. Fill application;2. Submit documents;3. Pay fee","ID, Sale agreement, Maps",Varies,10 days,Landowners
+Apply for Water Connection,Utilities,Get water supply at property,"1. Fill application;2. Submit documents;3. Pay fee","ID, Land title",Varies,7 days,Property owners
+Apply for Electricity Connection,Utilities,Get electricity supply,"1. Fill application;2. Submit documents;3. Pay fee","ID, Land title",Varies,7 days,Property owners
+Renew NHIF Card,Health,Renew existing health membership,"1. Log in to NHIF portal;2. Update info;3. Pay contributions","NHIF card, ID",500 KES,2 days,Existing members
+Apply for Passport Replacement,Immigration,Replace lost or damaged passport,"1. Fill application;2. Submit police abstract;3. Pay fee","Police Abstract, ID",5000 KES,10 days,Citizens above 18
+Apply for Import Permit,Business,Permit to import goods,"1. Fill application;2. Submit invoices;3. Pay fee","Invoice, ID, KRA PIN",Varies,5 days,Business owners
+Apply for Export Permit,Business,Permit to export goods,"1. Fill application;2. Submit invoices;3. Pay fee","Invoice, ID, KRA PIN",Varies,5 days,Business owners
+Apply for Birth Certificate Replacement,Immigration,Replace lost birth certificate,"1. Fill application;2. Submit ID;3. Pay fee","ID, Police Abstract",1000 KES,5 days,Citizens
+Apply for Marriage Certificate Replacement,Immigration,Replace lost marriage certificate,"1. Fill form;2. Submit documents;3. Pay fee","ID, Original marriage certificate copy",2000 KES,7 days,Couples
+Apply for Divorce Certificate,Immigration,Obtain divorce certificate,"1. Fill application;2. Submit documents;3. Pay fee","Marriage Certificate, ID",2000 KES,10 days,Couples
+Register NGO,Business,Register non-governmental organization,"1. Fill application;2. Submit constitution;3. Pay fee","Constitution, ID of officials",2000 KES,7 days,NGO founders
+Apply for Driver’s Abstract,Transport,Obtain official driving record,"1. Fill request;2. Submit documents;3. Pay fee","ID, Driving license",500 KES,3 days,Drivers
+Apply for Tax Compliance Certificate,Taxes,Obtain KRA compliance certificate,"1. Fill application;2. Pay fee;3. Submit documents","KRA PIN, ID",200 KES,2 days,All taxpayers
+Register for VAT,Taxes,Register for Value Added Tax,"1. Fill application;2. Submit documents;3. Receive VAT number","Business Registration, KRA PIN",0 KES,3 days,Business owners
+Apply for Construction Approval,Urban Planning,Approval for construction projects,"1. Submit plans;2. Pay fee;3. Wait for inspection","Architectural plans, Land title",Varies,14 days,Property owners
+Apply for Tourism License,Business,Operate tourism business legally,"1. Fill application;2. Submit documents;3. Pay fee","Business registration, ID",3000 KES,5 days,Business owners
+Register for Birth Registration Online,Immigration,Register a newborn digitally,"1. Log in to eCitizen;2. Fill form;3. Submit online","Parents ID, Child details",0 KES,3 days,Parents
+Apply for Health Certificate,Health,Obtain medical fitness certificate,"1. Visit medical officer;2. Fill application;3. Pay fee","ID, Medical exam results",1000 KES,2 days,All citizens
+Apply for Marriage Counselling Certificate,Social Services,Obtain pre-marriage counselling certificate,"1. Attend counselling;2. Submit attendance;3. Apply for certificate","ID, Marriage forms",500 KES,3 days,Couples
+Apply for Land Rent,Land Services,Pay rent for government land,"1. Fill application;2. Submit documents;3. Pay fee","Lease agreement, ID",Varies,7 days,Eligible tenants
+Apply for National ID Replacement,Immigration,Replace lost national ID,"1. Fill application;2. Submit police abstract;3. Pay fee","Police abstract, old ID",1000 KES,5 days,Citizens above 18
+Apply for Passport Renewal (Children),Immigration,Renew children’s passport,"1. Fill form;2. Submit documents;3. Pay fee","Child’s birth certificate, Parent’s ID",4000 KES,10 days,Children under 18
+Apply for Fire Safety Certificate,Security,Obtain fire safety compliance certificate,"1. Fill application;2. Submit plans;3. Pay fee","ID, Building plans",2000 KES,5 days,Building owners
+Apply for Food Hygiene Certificate,Health,Obtain food handling license,"1. Fill application;2. Submit documents;3. Pay fee","ID, Business registration",1500 KES,5 days,Food business owners
+Apply for Environmental Impact Assessment,Environment,Obtain clearance for projects,"1. Submit project report;2. Pay fee;3. Wait for approval","Project report, ID",5000 KES,14 days,Project developers
+Apply for Firearm Renewal,Security,Renew firearm license,"1. Fill application;2. Submit documents;3. Pay fee","Old firearm license, ID",4000 KES,7 days,Eligible citizens
