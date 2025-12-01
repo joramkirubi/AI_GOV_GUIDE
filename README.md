@@ -1,3 +1,104 @@
+# AI Government Service Guide — Backend
+
+This repository now contains the Django backend for the AI Government Service Guide. The frontend has been removed; this README documents how to set up and run the backend only.
+
+## What this is
+
+- A Django project that stores government services and exposes REST APIs to list/query services and a chat endpoint that integrates with an AI provider.
+- Includes a CSV importer (`import_services`) to bulk-load service data.
+
+## Requirements
+
+- Python 3.10 or newer
+- Git
+- An OpenAI API key (if you want chat/AI integration)
+
+## Quick start (Windows PowerShell)
+
+1. Clone the repo and enter it:
+
+```powershell
+git clone <repo-url>
+cd ai-gov-guide
+```
+
+2. Create and activate a virtual environment:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+3. Install Python dependencies:
+
+```powershell
+pip install -r requirements.txt
+```
+
+4. Environment variables
+
+Copy the example env file and edit the values:
+
+```powershell
+Copy-Item .envexample .env
+notepad .env
+```
+
+At minimum set `OPENAI_API_KEY` (if using chat) and confirm `DJANGO_SETTINGS_MODULE=backend.settings`.
+
+5. Database migrations and sample data
+
+```powershell
+python manage.py migrate
+python manage.py import_services services.csv
+```
+
+6. Run the development server
+
+```powershell
+python manage.py runserver
+```
+
+The backend will be available at `http://127.0.0.1:8000`.
+
+## Useful commands
+
+- Run tests: `python manage.py test`
+- Create superuser: `python manage.py createsuperuser` (then visit `/admin/`)
+- Import services from CSV: `python manage.py import_services services.csv`
+
+## API endpoints
+
+- Services: `GET /api/services/` and related REST endpoints.
+- Chat: `POST /api/chat/` — accepts a JSON payload like `{ "message": "How do I apply for a passport?" }` and returns a reply. This may require `OPENAI_API_KEY`.
+
+## Project layout (relevant parts)
+
+```
+ai-gov-guide/
+├── backend/            # Django project configuration (settings, URLs, WSGI/ASGI)
+├── services/           # Django app with models, serializers, views, management commands
+├── chat/               # Chat app (chat endpoint + models/views)
+├── manage.py
+├── requirements.txt
+├── services.csv        # Sample data for import
+└── db.sqlite3          # SQLite database (development)
+```
+
+## Notes & next steps
+
+- This repository no longer contains a frontend. If you need a UI, provide a separate frontend project and configure it to call the backend APIs.
+- Consider switching from SQLite to Postgres for production deployments.
+- Ensure `DEBUG=False` and proper `ALLOWED_HOSTS` in production.
+
+If you'd like, I can also:
+
+- Commit this README change and create a small `RELEASE_NOTES.md` explaining that the frontend was removed.
+- Add CI checks to run `python manage.py test` on push.
+
+---
+
+If you want any wording changed or additional instructions (Docker, deployment notes, or example requests), tell me which and I'll update the README.
 # AI Government Service Guide
 
 A full-stack app that helps people figure out how to apply for government services. You can search through a database of services and chat with an AI that explains the steps.

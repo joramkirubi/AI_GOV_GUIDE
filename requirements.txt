@@ -2,6 +2,7 @@ Django==5.2.8
 djangorestframework
 python-dotenv
 openai
+groq
 django-cors-headers
 
 # Optional / common extras you may want later:
